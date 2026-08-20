@@ -2,6 +2,7 @@ import React from 'react'
 import schedly from '../assets/schedly.png'
 import jprep  from '../assets/jprep.png'
 import airesume  from '../assets/airesumereviewer.png'
+import forkymarket from '../assets/forkymarket.jpeg'
 import  {motion} from 'motion/react';
 const Projects = () => {
   return (
@@ -48,6 +49,22 @@ const Projects = () => {
             <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
             <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
             <p className='text-green-400 bg-green-500 bg-opacity-25 px-2 py-1 text-sm rounded'>MongoDB</p>
+          </div>
+        </motion.div>
+        <motion.div initial={{y:30 , opacity:0}} animate={{y:0 , opacity:1}} transition={{ease:"easeInOut" , duration:6}} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
+          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
+          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>JPrep </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/JobPrep", "_blank")}}> source</span>
+          </div>
+          <img src={forkymarket} alt="" className=' rounded-lg w-fit object-fill border border-black ' />
+          <h2 className='text-md text-gray-300 mt-2'>Crypto Analysis AI Agent</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'> Forkymarket is a full-stack cryptocurrency market dashboard built with React 19, TypeScript, Express 5, and PostgreSQL. It streams live prices for all USDT trading pairs on Binance via WebSocket, updating every 2 seconds, and displays top coins by volume alongside daily gainers and losers. Users can search through 484 coins and get AI-powered COP (up) or DROP (down) predictions with a confidence score and reasoning, powered by OpenRouter's GPT-4o-mini — which also backs a chat feature where users can ask follow-up questions about any coin, with conversation history saved in the browser. The app includes a rotating crypto news feed from Finnhub, JWT-based authentication with bcrypt password hashing, and a profile page. The visual layer uses a custom Ferrofluid WebGL shader background and BorderGlow effects to give it a dark, moody aesthetic with mauve accents.</p>
+          <div className='flex gap-1 flex-wrap'>
+            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
+            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
+            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
+            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
+            <p className='text-zinc-300 bg-gray-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PostgreSQL</p>
+            <p className='text-yellow-400 bg-yellow-500 bg-opacity-25 px-2 py-1 text-sm rounded'>OpenRouter</p>
           </div>
         </motion.div>
     </div>
