@@ -2,11 +2,9 @@ import linkedinImg from "../assets/linkedin.png";
 import githubImg from "../assets/github.png";
 import osso from "../assets/osso.jpeg";
 import BlurText from "../Techs/BlurText";
-// import Skills from "../components/Skills";
 import { motion as Motion } from "motion/react";
 import Projects from "../components/Projects";
-// import jojo from "../assets/jojo.png";
-import tbc from "../assets/tbc.png";
+import Skills from "../components/Skills";
 
 const Home = () => {
   const linkedIn = () => {
@@ -86,13 +84,12 @@ const Home = () => {
         </div>
 
       </div>
-        <div className="flex max-w-full mt-6">
-          {/* <Skills /> */}
-          <Projects />
-        </div>
-        <div className="flex w-full my-16 justify-end">
-        <img className="flex  object-fit rounded-2xl mr-5 w-[40%] h-24 " src={tbc} alt="" />
-        </div>
+      <Skills />
+      <section id="projects" className="w-full max-w-[1325px] mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+        {/* <h2 className="text-2xl md:text-3xl font-semibold mb-2">Projects</h2>
+        <p className="text-sm md:text-base text-zinc-400 mb-2">A few things I’ve designed and built.</p> */}
+        <Projects />
+      </section>
     </div>
   );
 };
