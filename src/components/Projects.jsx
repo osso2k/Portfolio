@@ -16,8 +16,8 @@ const Projects = () => {
   const [viewerOpen, setViewerOpen] = useState(false)
   const resumeReviewerImages = [
     { src: resumeReviewerLanding, alt: 'Resume Reviewer landing page', project: 'Resume Reviewer' },
-    { src: resumeReviewerReview, alt: 'Resume Reviewer resume feedback page', project: 'Resume Reviewer' },
     { src: resumeReviewerUpload, alt: 'Resume Reviewer résumé upload and role details page', project: 'Resume Reviewer' },
+    { src: resumeReviewerReview, alt: 'Resume Reviewer resume feedback page', project: 'Resume Reviewer' },
   ]
   const splicetifyImages = [
     { src: splicetify1, alt: 'Splicetify music guessing game home screen', project: 'Splicetify' },
