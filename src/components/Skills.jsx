@@ -14,18 +14,14 @@ const Skills = () => (
       <p className="text-sm md:text-base text-zinc-400 mt-1">Tools and technologies I’ve used across my projects.</p> */}
     </div>
     <div className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
-      {skillGroups.map(({ title, skills }, index) => (
+      {skillGroups.map(({ title, skills }) => (
         <motion.div
           key={title}
           initial={{ y: 20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ ease: "easeOut", duration: 0.45 }}
-          className={`rounded-lg border border-zinc-800 bg-[hsl(0,0%,6%)] p-4 ${
-            index === 0 || index === skillGroups.length - 1
-              ? "md:col-span-2 md:w-1/2 md:justify-self-center"
-              : ""
-          }`}
+          className="rounded-lg border border-zinc-800 bg-[hsl(0,0%,6%)] p-4"
         >
           <h3 className="text-base font-medium text-white mb-3">{title}</h3>
           <div className="flex flex-wrap gap-2">

@@ -57,56 +57,6 @@ const Projects = () => {
     <div className='max-w-[90%] mx-auto grid grid-cols-1 gap-1 sm:gap-2 md:gap-3 md:grid-cols-2 lg:grid-cols-3 mt-10 '>
         <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
           <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
-          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Schedly </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/Schedly", "_blank")}}> source</span>
-          </div>
-          <button type='button' onClick={() => openViewer([{ src: schedly, alt: 'Schedly weekly planner', project: 'Schedly' }])} aria-label='Open Schedly screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
-            <img src={schedly} alt='Schedly weekly planner' className='rounded-lg w-fit object-contain border border-black' />
-          </button>
-          <h2 className='text-md text-gray-300 mt-2'>Time management tool</h2>
-          <p className='font-medium text-sm my-2 text-gray-400'>Schedly is a weekly planner for organizing daily tasks and staying focused. Users can create an account, manage their schedule, and return to saved plans anytime. Built with React and an Express backend, it stores user data in PostgreSQL and provides a simple space to plan each week.</p>
-          <div className='flex gap-1 flex-wrap'>
-            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
-            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
-            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
-            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
-            <p className='text-zinc-300 bg-gray-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PostgreSQL</p>
-          </div>
-        </motion.div>
-        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
-          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
-          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Resume Reviewer </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/Resume-Analyzer", "_blank")}}> source</span>
-          </div>
-          <button type='button' onClick={() => openViewer([{ src: airesume, alt: 'Resume Reviewer interface', project: 'Resume Reviewer' }])} aria-label='Open Resume Reviewer screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
-            <img src={airesume} alt='Resume Reviewer interface' className='rounded-lg w-fit object-contain border border-black' />
-          </button>
-          <h2 className='text-md text-gray-300 mt-2'>Shows resume and ATS compatibility</h2>
-          <p className='font-medium text-sm my-2 text-gray-400'>Resume Reviewer compares an uploaded resume with a job description and returns an ATS score with practical feedback. Built with React and TypeScript, it processes PDF files and uses AI to assess formatting, keywords, and structure. Users can save reviews and revisit feedback as they improve their applications.</p>
-          <div className='flex gap-1 flex-wrap'>
-            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
-            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
-            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>React Router</p>
-            <p className='text-pink-300 bg-pink-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Puter js</p>
-          </div>
-        </motion.div>
-        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
-          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
-          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>JPrep </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/JobPrep", "_blank")}}> source</span>
-          </div>
-          <button type='button' onClick={() => openViewer([{ src: jprep, alt: 'JPrep interview preparation platform', project: 'JPrep' }])} aria-label='Open JPrep screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
-            <img src={jprep} alt='JPrep interview preparation platform' className='rounded-lg w-fit object-contain border border-black' />
-          </button>
-          <h2 className='text-md text-gray-300 mt-2'>Interview preparation platform</h2>
-          <p className='font-medium text-sm my-2 text-gray-400'>JPrep is a community platform where job seekers share real interview questions and support each other through the hiring process. Users can browse questions by role and connect with others preparing for interviews. Built with React, Express, and MongoDB, it turns shared experience into practical preparation.</p>
-          <div className='flex gap-1 flex-wrap'>
-            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
-            <p className='text-yellow-300 bg-yellow-300 bg-opacity-25 px-2 py-1 text-sm rounded'>JavaScript</p>
-            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
-            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
-            <p className='text-green-400 bg-green-500 bg-opacity-25 px-2 py-1 text-sm rounded'>MongoDB</p>
-          </div>
-        </motion.div>
-        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
-          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
             <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Splicetify</h1>
             <a
               href='https://github.com/osso2k/splicetify'
@@ -158,6 +108,74 @@ const Projects = () => {
             <p className='text-pink-300 bg-pink-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Appwrite</p>
           </div>
         </motion.div>
+        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
+          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
+          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Forkymarket </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/JobPrep", "_blank")}}> source</span>
+          </div>
+          <button type='button' onClick={() => openViewer([{ src: forkymarket, alt: 'Forkymarket crypto dashboard', project: 'Forkymarket' }])} aria-label='Open Forkymarket screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
+            <img src={forkymarket} alt='Forkymarket crypto dashboard' className='rounded-lg w-fit object-fill border border-black' />
+          </button>
+          <h2 className='text-md text-gray-300 mt-2'>Crypto Analysis AI Agent</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'>Forkymarket is a real-time crypto dashboard built with React, TypeScript, Express, and PostgreSQL. It streams Binance prices, highlights market movers, and lets users search coins and ask AI for price predictions or market insights. The app also includes crypto news, account authentication, and a custom WebGL interface.</p>
+          <div className='flex gap-1 flex-wrap'>
+            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
+            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
+            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
+            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
+            <p className='text-zinc-300 bg-gray-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PostgreSQL</p>
+            <p className='text-yellow-400 bg-yellow-500 bg-opacity-25 px-2 py-1 text-sm rounded'>OpenRouter</p>
+          </div>
+        </motion.div>
+        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
+          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
+          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Resume Reviewer </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/Resume-Analyzer", "_blank")}}> source</span>
+          </div>
+          <button type='button' onClick={() => openViewer([{ src: airesume, alt: 'Resume Reviewer interface', project: 'Resume Reviewer' }])} aria-label='Open Resume Reviewer screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
+            <img src={airesume} alt='Resume Reviewer interface' className='rounded-lg w-fit object-contain border border-black' />
+          </button>
+          <h2 className='text-md text-gray-300 mt-2'>Shows resume and ATS compatibility</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'>Resume Reviewer compares an uploaded resume with a job description and returns an ATS score with practical feedback. Built with React and TypeScript, it processes PDF files and uses AI to assess formatting, keywords, and structure. Users can save reviews and revisit feedback as they improve their applications.</p>
+          <div className='flex gap-1 flex-wrap'>
+            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
+            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
+            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>React Router</p>
+            <p className='text-pink-300 bg-pink-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Puter js</p>
+          </div>
+        </motion.div>
+        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
+          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
+          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Schedly </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/Schedly", "_blank")}}> source</span>
+          </div>
+          <button type='button' onClick={() => openViewer([{ src: schedly, alt: 'Schedly weekly planner', project: 'Schedly' }])} aria-label='Open Schedly screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
+            <img src={schedly} alt='Schedly weekly planner' className='rounded-lg w-fit object-contain border border-black' />
+          </button>
+          <h2 className='text-md text-gray-300 mt-2'>Time management tool</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'>Schedly is a weekly planner for organizing daily tasks and staying focused. Users can create an account, manage their schedule, and return to saved plans anytime. Built with React and an Express backend, it stores user data in PostgreSQL and provides a simple space to plan each week.</p>
+          <div className='flex gap-1 flex-wrap'>
+            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
+            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
+            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
+            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
+            <p className='text-zinc-300 bg-gray-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PostgreSQL</p>
+          </div>
+        </motion.div>
+        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
+          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
+          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>JPrep </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/JobPrep", "_blank")}}> source</span>
+          </div>
+          <button type='button' onClick={() => openViewer([{ src: jprep, alt: 'JPrep interview preparation platform', project: 'JPrep' }])} aria-label='Open JPrep screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
+            <img src={jprep} alt='JPrep interview preparation platform' className='rounded-lg w-fit object-contain border border-black' />
+          </button>
+          <h2 className='text-md text-gray-300 mt-2'>Interview preparation platform</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'>JPrep is a community platform where job seekers share real interview questions and support each other through the hiring process. Users can browse questions by role and connect with others preparing for interviews. Built with React, Express, and MongoDB, it turns shared experience into practical preparation.</p>
+          <div className='flex gap-1 flex-wrap'>
+            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
+            <p className='text-yellow-300 bg-yellow-300 bg-opacity-25 px-2 py-1 text-sm rounded'>JavaScript</p>
+            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
+            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
+            <p className='text-green-400 bg-green-500 bg-opacity-25 px-2 py-1 text-sm rounded'>MongoDB</p>
+          </div>
+        </motion.div>
         {viewerOpen && createPortal(
           <AnimatePresence>
             <motion.div
@@ -176,7 +194,7 @@ const Projects = () => {
                 onClick={(event) => event.stopPropagation()}
                 role='dialog'
                 aria-modal='true'
-                aria-label='Splicetify screenshot viewer'
+                aria-label='Project screenshot viewer'
                 className='w-full max-w-3xl overflow-hidden rounded-2xl border border-zinc-700 bg-[hsl(0,0%,7%)] shadow-2xl'
               >
                 <div className='flex items-center justify-between border-b border-zinc-800 px-4 py-3'>
@@ -230,24 +248,6 @@ const Projects = () => {
           </AnimatePresence>,
           document.body
         )}
-        <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
-          <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
-          <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Forkymarket </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/JobPrep", "_blank")}}> source</span>
-          </div>
-          <button type='button' onClick={() => openViewer([{ src: forkymarket, alt: 'Forkymarket crypto dashboard', project: 'Forkymarket' }])} aria-label='Open Forkymarket screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
-            <img src={forkymarket} alt='Forkymarket crypto dashboard' className='rounded-lg w-fit object-fill border border-black' />
-          </button>
-          <h2 className='text-md text-gray-300 mt-2'>Crypto Analysis AI Agent</h2>
-          <p className='font-medium text-sm my-2 text-gray-400'>Forkymarket is a real-time crypto dashboard built with React, TypeScript, Express, and PostgreSQL. It streams Binance prices, highlights market movers, and lets users search coins and ask AI for price predictions or market insights. The app also includes crypto news, account authentication, and a custom WebGL interface.</p>
-          <div className='flex gap-1 flex-wrap'>
-            <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
-            <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
-            <p className='text-green-700 bg-green-800 bg-opacity-25 px-2 py-1 text-sm rounded'>Node</p>
-            <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Express</p>
-            <p className='text-zinc-300 bg-gray-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PostgreSQL</p>
-            <p className='text-yellow-400 bg-yellow-500 bg-opacity-25 px-2 py-1 text-sm rounded'>OpenRouter</p>
-          </div>
-        </motion.div>
     </div>
   )
 }
