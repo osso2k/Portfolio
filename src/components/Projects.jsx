@@ -112,7 +112,7 @@ const Projects = () => {
               href='https://github.com/osso2k/splicetify'
               target='_blank'
               rel='noreferrer noopener'
-              className='h-fit mb-2 rounded border border-black bg-zinc-800 bg-opacity-35 px-4 py-1 text-md text-zinc-300 transition hover:opacity-70'
+              className='cursor-pointer hover:opacity-55 text-md px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded'
             >
               source
             </a>
