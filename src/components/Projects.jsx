@@ -2,7 +2,9 @@ import React, { useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import schedly from '../assets/schedly.png'
 import jprep  from '../assets/jprep.png'
-import airesume  from '../assets/airesumereviewer.png'
+import resumeReviewerLanding from '../assets/resume-reviewer-landing.png'
+import resumeReviewerReview from '../assets/resume-reviewer-review.png'
+import resumeReviewerUpload from '../assets/resume-reviewer-upload.png'
 import forkymarket from '../assets/forkymarket.jpeg'
 import splicetify1 from '../assets/splicetify1.png'
 import splicetify2 from '../assets/splicetify2.png'
@@ -10,7 +12,13 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react'
 const Projects = () => {
   const [splicetifyImage, setSplicetifyImage] = useState(0)
+  const [resumeReviewerImage, setResumeReviewerImage] = useState(0)
   const [viewerOpen, setViewerOpen] = useState(false)
+  const resumeReviewerImages = [
+    { src: resumeReviewerLanding, alt: 'Resume Reviewer landing page', project: 'Resume Reviewer' },
+    { src: resumeReviewerReview, alt: 'Resume Reviewer resume feedback page', project: 'Resume Reviewer' },
+    { src: resumeReviewerUpload, alt: 'Resume Reviewer résumé upload and role details page', project: 'Resume Reviewer' },
+  ]
   const splicetifyImages = [
     { src: splicetify1, alt: 'Splicetify music guessing game home screen', project: 'Splicetify' },
     { src: splicetify2, alt: 'Splicetify room and playlist interface', project: 'Splicetify' },
@@ -38,6 +46,10 @@ const Projects = () => {
 
   const showPreviousSplicetifyImage = () => {
     setSplicetifyImage((current) => (current + splicetifyImages.length - 1) % splicetifyImages.length)
+  }
+
+  const showNextResumeReviewerImage = () => {
+    setResumeReviewerImage((current) => (current + 1) % resumeReviewerImages.length)
   }
 
   useEffect(() => {
@@ -130,16 +142,41 @@ const Projects = () => {
           <div className='flex justify-between mb-5 border-b border-zinc-800 mx-5'>
           <h1 className='italic text-xl md:text-2xl pr-2 font-semibold '>Resume Reviewer </h1> <span className='cursor-pointer hover:opacity-55 text-md  px-4 py-1 h-fit mb-2 bg-zinc-800 border border-black bg-opacity-35 text-zinc-600 rounded' onClick={()=>{window.open("https://github.com/osso2k/Resume-Analyzer", "_blank")}}> source</span>
           </div>
-          <button type='button' onClick={() => openViewer([{ src: airesume, alt: 'Resume Reviewer interface', project: 'Resume Reviewer' }])} aria-label='Open Resume Reviewer screenshot' className='block w-full cursor-zoom-in rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'>
-            <img src={airesume} alt='Resume Reviewer interface' className='rounded-lg w-fit object-contain border border-black' />
-          </button>
-          <h2 className='text-md text-gray-300 mt-2'>Shows resume and ATS compatibility</h2>
-          <p className='font-medium text-sm my-2 text-gray-400'>Resume Reviewer compares an uploaded resume with a job description and returns an ATS score with practical feedback. Built with React and TypeScript, it processes PDF files and uses AI to assess formatting, keywords, and structure. Users can save reviews and revisit feedback as they improve their applications.</p>
+          <div className='group relative overflow-hidden rounded-lg border border-zinc-800 bg-black'>
+            <button
+              type='button'
+              onClick={() => openViewer(resumeReviewerImages, resumeReviewerImage)}
+              aria-label='Open Resume Reviewer screenshot viewer'
+              className='block w-full cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white'
+            >
+              <img
+                src={resumeReviewerImages[resumeReviewerImage].src}
+                alt={resumeReviewerImages[resumeReviewerImage].alt}
+                className='aspect-video w-full object-contain'
+              />
+            </button>
+            <button
+              type='button'
+              onClick={showNextResumeReviewerImage}
+              aria-label='Show next Resume Reviewer screenshot'
+              className='absolute right-3 top-1/2 -translate-y-1/2 rounded-full border border-white/30 bg-black/70 p-3 text-white opacity-0 shadow-lg transition hover:bg-black focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white group-hover:opacity-100 group-focus-within:opacity-100 [@media(hover:none)]:opacity-100'
+            >
+              <span aria-hidden='true' className='block text-xl leading-none'>→</span>
+            </button>
+            <div className='absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-black/70 px-2 py-1 text-xs text-zinc-200'>
+              {resumeReviewerImage + 1} / {resumeReviewerImages.length}
+            </div>
+          </div>
+          <h2 className='text-md text-gray-300 mt-2'>Role-specific résumé review</h2>
+          <p className='font-medium text-sm my-2 text-gray-400'>Resume Reviewer helps people improve their résumés before applying. Start from a dedicated landing page, upload a résumé, then review clear feedback in a focused interface designed to make suggestions easy to scan and act on. The responsive design keeps the experience clean and welcoming across screen sizes.</p>
           <div className='flex gap-1 flex-wrap'>
             <p className='text-cyan-400 bg-cyan-600 bg-opacity-25 px-2 py-1 text-sm rounded'>React</p>
             <p className='text-blue-400 bg-blue-600 bg-opacity-25 px-2 py-1 text-sm rounded'>TypeScript</p>
             <p className='text-blue-300 bg-blue-500 bg-opacity-25 px-2 py-1 text-sm rounded'>React Router</p>
-            <p className='text-pink-300 bg-pink-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Puter js</p>
+            <p className='text-purple-300 bg-purple-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Vite</p>
+            <p className='text-cyan-300 bg-cyan-500 bg-opacity-25 px-2 py-1 text-sm rounded'>Tailwind CSS 4</p>
+            <p className='text-red-300 bg-red-500 bg-opacity-25 px-2 py-1 text-sm rounded'>PDF.js</p>
+            <p className='text-green-300 bg-green-500 bg-opacity-25 px-2 py-1 text-sm rounded'>React Dropzone</p>
           </div>
         </motion.div>
         <motion.div initial={{ y: 24, opacity: 0 }} whileInView={{ y: 0, opacity: 1 }} viewport={{ once: true, amount: 0.15 }} transition={{ ease: "easeOut", duration: 0.5 }} className='bg-[hsl(0,0%,6%)] px-2 py-4 rounded-lg '>
